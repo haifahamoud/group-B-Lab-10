@@ -1,0 +1,52 @@
+*{
+	padding:0;
+	margin:0;
+	box-sizing:border-box;
+	
+}
+div{
+	color:white;
+	padding:20px;
+	width:100px;
+	
+}
+#one{
+	background:red;
+	/*transition-duration:2s;
+	transition-delay:0.5s;
+	transition-property:width;
+ transition-timing-function:easy-in;*/
+ /*transition:all 2s 0.7s linear;*/
+ 	
+}
+#one:hover{
+	background:yellow;
+		margin-left:20px;
+		width:150px;
+		
+ 	
+}
+#two{
+	background:green;
+	
+}
+#three{
+	background:blue;
+	
+}
+img{ 
+/*filter:grayscale(100%);*/
+/*filter:blur(5px);*/
+/*filter:invert(90%);*/
+/*filter:opacity(30%);*/
+
+}
+img:hover{ 
+/*filter:grayscale(0%);*/
+/*filter:blur(0px);*/
+/*filter:invert(0%);*/
+/*filter:opacity(100%);*/
+}
+
+
+
